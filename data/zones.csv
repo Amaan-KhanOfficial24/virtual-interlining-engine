@@ -1,0 +1,43 @@
+zone_id,name,continent,hub_airport,transit_score,cache_ttl_min,vi_suitable,airports
+gulf,Gulf,Asia and Middle East,DXB,10,15,true,AUH DXB SHJ DWC RKT
+oman,Oman,Asia and Middle East,MCT,5,30,false,MCT SLL
+saudi,Saudi,Asia and Middle East,RUH,6,20,false,RUH JED DMM AHB
+jordan,Jordan,Asia and Middle East,AMM,5,30,true,AMM AQJ
+egypt,Egypt,Asia and Middle East,CAI,5,30,false,CAI HRG SSH LXR
+levant,Levant,Asia and Middle East,BEY,4,45,false,BEY DAM
+north_india,North India,Asia and Middle East,DEL,7,20,true,DEL ATQ JDH
+south_india,South India,Asia and Middle East,BOM,7,20,true,BOM BLR HYD MAA COK
+sri_lanka,Sri Lanka,Asia and Middle East,CMB,4,60,false,CMB
+pakistan,Pakistan,Asia and Middle East,KHI,5,30,false,KHI LHE ISB
+bangladesh,Bangladesh,Asia and Middle East,DAC,4,30,false,DAC CGP
+se_asia_hub,SE Asia Hub,Asia and Middle East,SIN,9,15,true,SIN KUL BKK DMK
+indonesia,Indonesia,Asia and Middle East,CGK,6,15,true,CGK DPS SUB
+philippines,Philippines,Asia and Middle East,MNL,5,20,false,MNL CEB DVO
+japan,Japan,Asia and Middle East,NRT,6,30,false,NRT HND KIX NGO
+korea,Korea,Asia and Middle East,ICN,7,20,true,ICN GMP
+east_china,East China,Asia and Middle East,PVG,5,30,false,PVG SHA HGH
+north_china,North China,Asia and Middle East,PEK,4,30,false,PEK TSN
+hk_macau,HK–Macau,Asia and Middle East,HKG,7,20,true,HKG MFM
+turkey,Turkey,Europe,IST,9,15,true,IST SAW AYT ADB
+w_europe_core,W. Europe core,Europe,FRA,9,30,true,FRA AMS BRU ZRH
+paris_metro,Paris metro,Europe,CDG,8,15,true,CDG ORY BVA
+london_metro,London metro,Europe,LHR,9,15,true,LHR LGW STN LCY LTN
+iberia,Iberia,Europe,MAD,7,20,true,MAD BCN LIS FAO PMI
+italy,Italy,Europe,FCO,6,15,true,FCO MXP BGY NAP CIA
+balkans,Balkans,Europe,ATH,5,20,false,ATH SKP TIA PRN OHD
+e_europe,E. Europe,Europe,BUD,6,15,true,WAW BUD PRG BRQ KTW
+nordic,Nordic,Europe,ARN,5,30,false,ARN CPH HEL OSL RVN
+n_atlantic,N. Atlantic,North America,JFK,7,30,false,JFK EWR BOS YYZ
+us_west_coast,US West Coast,North America,LAX,6,30,false,LAX SFO SEA SAN
+central_america,Central America,North America,MEX,5,20,false,MEX GDL MTY SJO
+caribbean,Caribbean,North America,MIA,5,20,false,MIA SJU AUA CUN
+northern_s_america,Northern S. America,South America,BOG,5,20,false,BOG LIM GYE UIO
+brazil,Brazil,South America,GRU,6,15,false,GRU GIG BSB CGH
+southern_s_america,Southern S. America,South America,EZE,4,30,false,EZE SCL MVD COR
+southern_africa,Southern Africa,Africa,JNB,5,30,false,JNB CPT DUR
+east_africa,East Africa,Africa,NBO,5,30,false,NBO ADD DAR EBB JRO
+north_africa,North Africa,Africa,CMN,5,20,false,CMN RAK AGA CAI ALG TUN
+australia_east,Australia East,Oceania,SYD,6,30,false,SYD MEL BNE CBR
+new_zealand,New Zealand,Oceania,AKL,4,45,false,AKL WLG CHC ZQN
+australia_west,Australia West,Oceania,PER,4,30,false,PER BHB
+pacific_islands,Pacific Islands,Oceania,PPT,3,60,false,PPT NAN APW RAR

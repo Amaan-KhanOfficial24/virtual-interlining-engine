@@ -1,0 +1,9 @@
+[project]
+name = "vi-engine"
+version = "0.1.0"
+description = "Zone-based virtual interlining flight search: hub graph, cheapest-route algorithms, MCT and visa validation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

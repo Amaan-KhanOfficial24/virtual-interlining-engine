@@ -1,0 +1,4 @@
+passport_iso,transit_iata,action
+XA,IST,ALLOW
+XB,IST,WARN
+XC,BUD,BLOCK
