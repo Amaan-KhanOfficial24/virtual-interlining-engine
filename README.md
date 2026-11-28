@@ -16,7 +16,8 @@
 git clone https://github.com/Amaan-KhanOfficial24/virtual-interlining-engine
 cd virtual-interlining-engine
 PYTHONPATH=src python -m vi_engine AUH LHR     # cheapest routes on the sample graph
-pip install pytest && pytest -q                # 13 tests from the QA plan in section 9
+PYTHONPATH=src python -m vi_engine AUH LHR --passport XC --layover 90   # with MCT and visa checks
+pip install pytest && pytest -q                # 14 tests from the QA plan in section 9
 ```
 
 ```text

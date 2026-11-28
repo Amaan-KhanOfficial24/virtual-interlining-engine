@@ -91,3 +91,11 @@ def test_ranking_by_price_and_saving_label():
     results = rank(list(zip(routes, verdicts)), direct_fare=295)
     assert results[0].route.total == 240
     assert "VI saves $55" in results[0].label
+
+
+def test_cli_prints_ranked_and_rejected_routes(capsys):
+    from vi_engine.__main__ import main
+    main(["AUH", "LHR", "--passport", "XC"])
+    out = capsys.readouterr().out
+    assert "[REJECTED] transit visa required at BUD" in out
+    assert "1. $295  AUH -> LHR" in out
